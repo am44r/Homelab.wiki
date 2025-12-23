@@ -1,6 +1,6 @@
-# Welcome to the th3c0mp1l3r Wiki
+# Welcome to the Lab's Wiki
 
-This Wiki serves as the official technical documentation for the **th3c0mp1l3r** server environment. This project focuses on high-performance virtualization, secure mesh networking, and automated data extraction.
+This Wiki serves as the official technical documentation for the server environment. This project focuses on high-performance virtualization, secure mesh networking, and automated data extraction.
 
 ## 🏗️ Core Architecture
 * **Hardware Host:** Custom Lenovo P920 Workstation/Server.
